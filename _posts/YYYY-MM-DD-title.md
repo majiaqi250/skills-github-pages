@@ -1,0 +1,4 @@
+YOUR-TITLE
+title: "YOUR-TITLE"
+date: YYYY-MM-DD
+YYYY-MM-DD
